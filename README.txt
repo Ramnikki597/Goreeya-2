@@ -1,0 +1,1 @@
+Upload index.html to Netlify/Vercel/GitHub Pages, then set it as Web App URL in @BotFather.
